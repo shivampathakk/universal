@@ -1,0 +1,401 @@
+{
+  "users": [
+    {
+      "id": "c890",
+      "name": "shivam",
+      "email": "shivam@gmail.com",
+      "password": "Balaji@16",
+      "image": ""
+    }
+  ],
+  "favorites": [
+    {
+      "id": "b918",
+      "userId": "c890",
+      "product": {
+        "id": "19",
+        "title": "Opna Women's Short Sleeve Moisture",
+        "subtitle": "women's clothing",
+        "price": 7.95,
+        "image": "https://fakestoreapi.com/img/51eg55uWmdL._AC_UX679_t.png",
+        "description": "100% Polyester, Machine wash, 100% cationic polyester interlock, Machine Wash & Pre Shrunk for a Great Fit, Lightweight, roomy and highly breathable with moisture wicking fabric which helps to keep moisture away, Soft Lightweight Fabric with comfortable V-neck collar and a slimmer fit, delivers a sleek, more feminine silhouette and Added Comfort",
+        "raw": {
+          "id": 19,
+          "title": "Opna Women's Short Sleeve Moisture",
+          "price": 7.95,
+          "description": "100% Polyester, Machine wash, 100% cationic polyester interlock, Machine Wash & Pre Shrunk for a Great Fit, Lightweight, roomy and highly breathable with moisture wicking fabric which helps to keep moisture away, Soft Lightweight Fabric with comfortable V-neck collar and a slimmer fit, delivers a sleek, more feminine silhouette and Added Comfort",
+          "category": "women's clothing",
+          "image": "https://fakestoreapi.com/img/51eg55uWmdL._AC_UX679_t.png",
+          "rating": {
+            "rate": 4.5,
+            "count": 146
+          }
+        }
+      }
+    },
+    {
+      "id": "1a90",
+      "userId": "c890",
+      "product": {
+        "id": "1",
+        "title": "Fjallraven - Foldsack No. 1 Backpack, Fits 15 Laptops",
+        "subtitle": "men's clothing",
+        "price": 109.95,
+        "image": "https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_t.png",
+        "description": "Your perfect pack for everyday use and walks in the forest. Stash your laptop (up to 15 inches) in the padded sleeve, your everyday",
+        "raw": {
+          "id": 1,
+          "title": "Fjallraven - Foldsack No. 1 Backpack, Fits 15 Laptops",
+          "price": 109.95,
+          "description": "Your perfect pack for everyday use and walks in the forest. Stash your laptop (up to 15 inches) in the padded sleeve, your everyday",
+          "category": "men's clothing",
+          "image": "https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_t.png",
+          "rating": {
+            "rate": 3.9,
+            "count": 120
+          }
+        }
+      }
+    },
+    {
+      "id": "3f98",
+      "userId": "c890",
+      "product": {
+        "id": "5",
+        "title": "John Hardy Women's Legends Naga Gold & Silver Dragon Station Chain Bracelet",
+        "subtitle": "jewelery",
+        "price": 695,
+        "image": "https://fakestoreapi.com/img/71pWzhdJNwL._AC_UL640_QL65_ML3_t.png",
+        "description": "From our Legends Collection, the Naga was inspired by the mythical water dragon that protects the ocean's pearl. Wear facing inward to be bestowed with love and abundance, or outward for protection.",
+        "raw": {
+          "id": 5,
+          "title": "John Hardy Women's Legends Naga Gold & Silver Dragon Station Chain Bracelet",
+          "price": 695,
+          "description": "From our Legends Collection, the Naga was inspired by the mythical water dragon that protects the ocean's pearl. Wear facing inward to be bestowed with love and abundance, or outward for protection.",
+          "category": "jewelery",
+          "image": "https://fakestoreapi.com/img/71pWzhdJNwL._AC_UL640_QL65_ML3_t.png",
+          "rating": {
+            "rate": 4.6,
+            "count": 400
+          }
+        }
+      }
+    },
+    {
+      "id": "377a",
+      "userId": "c890",
+      "product": {
+        "id": "6",
+        "title": "Solid Gold Petite Micropave ",
+        "subtitle": "jewelery",
+        "price": 168,
+        "image": "https://fakestoreapi.com/img/61sbMiUnoGL._AC_UL640_QL65_ML3_t.png",
+        "description": "Satisfaction Guaranteed. Return or exchange any order within 30 days.Designed and sold by Hafeez Center in the United States. Satisfaction Guaranteed. Return or exchange any order within 30 days.",
+        "raw": {
+          "id": 6,
+          "title": "Solid Gold Petite Micropave ",
+          "price": 168,
+          "description": "Satisfaction Guaranteed. Return or exchange any order within 30 days.Designed and sold by Hafeez Center in the United States. Satisfaction Guaranteed. Return or exchange any order within 30 days.",
+          "category": "jewelery",
+          "image": "https://fakestoreapi.com/img/61sbMiUnoGL._AC_UL640_QL65_ML3_t.png",
+          "rating": {
+            "rate": 3.9,
+            "count": 70
+          }
+        }
+      }
+    },
+    {
+      "id": "82be",
+      "userId": "c890",
+      "product": {
+        "id": "7",
+        "title": "White Gold Plated Princess",
+        "subtitle": "jewelery",
+        "price": 9.99,
+        "image": "https://fakestoreapi.com/img/71YAIFU48IL._AC_UL640_QL65_ML3_t.png",
+        "description": "Classic Created Wedding Engagement Solitaire Diamond Promise Ring for Her. Gifts to spoil your love more for Engagement, Wedding, Anniversary, Valentine's Day...",
+        "raw": {
+          "id": 7,
+          "title": "White Gold Plated Princess",
+          "price": 9.99,
+          "description": "Classic Created Wedding Engagement Solitaire Diamond Promise Ring for Her. Gifts to spoil your love more for Engagement, Wedding, Anniversary, Valentine's Day...",
+          "category": "jewelery",
+          "image": "https://fakestoreapi.com/img/71YAIFU48IL._AC_UL640_QL65_ML3_t.png",
+          "rating": {
+            "rate": 3,
+            "count": 400
+          }
+        }
+      }
+    },
+    {
+      "id": "9c4d",
+      "userId": "c890",
+      "product": {
+        "id": "8329",
+        "title": "hello",
+        "subtitle": "custom",
+        "price": 500,
+        "image": "file:///storage/emulated/0/Android/data/com.universalshop/files/Pictures/4ce94062-56cf-4a5d-8343-25c17c7e9642.jpg",
+        "description": "sadfgafgfd",
+        "raw": {
+          "id": "8329",
+          "productId": "c_1767552333713",
+          "title": "hello",
+          "price": 500,
+          "description": "sadfgafgfd",
+          "category": "custom",
+          "image": "file:///storage/emulated/0/Android/data/com.universalshop/files/Pictures/4ce94062-56cf-4a5d-8343-25c17c7e9642.jpg",
+          "rating": {
+            "rate": 0,
+            "count": 0
+          }
+        }
+      }
+    },
+    {
+      "id": "63bb",
+      "userId": "c890",
+      "product": {
+        "id": "fec6",
+        "title": "ghj",
+        "subtitle": "custom",
+        "price": 0,
+        "image": "",
+        "description": "",
+        "raw": {
+          "id": "fec6",
+          "productId": "c_1767552393186",
+          "title": "ghj",
+          "price": 0,
+          "description": "",
+          "category": "custom",
+          "image": "",
+          "rating": {
+            "rate": 0,
+            "count": 0
+          }
+        }
+      }
+    },
+    {
+      "id": "d71c",
+      "userId": "c890",
+      "product": {
+        "id": "33",
+        "title": "Modern Minimalist Workstation Setup",
+        "subtitle": "Furniture",
+        "price": 49,
+        "image": "https://i.imgur.com/3oXNBst.jpeg",
+        "images": [
+          "https://i.imgur.com/3oXNBst.jpeg",
+          "https://i.imgur.com/ErYYZnT.jpeg",
+          "https://i.imgur.com/boBPwYW.jpeg"
+        ],
+        "description": "Elevate your home office with our Modern Minimalist Workstation Setup, featuring a sleek wooden desk topped with an elegant computer, stylish adjustable wooden desk lamp, and complimentary accessories for a clean, productive workspace. This setup is perfect for professionals seeking a contemporary look that combines functionality with design.",
+        "raw": {
+          "id": 33,
+          "title": "Modern Minimalist Workstation Setup",
+          "slug": "modern-minimalist-workstation-setup",
+          "price": 49,
+          "description": "Elevate your home office with our Modern Minimalist Workstation Setup, featuring a sleek wooden desk topped with an elegant computer, stylish adjustable wooden desk lamp, and complimentary accessories for a clean, productive workspace. This setup is perfect for professionals seeking a contemporary look that combines functionality with design.",
+          "category": {
+            "id": 3,
+            "name": "Furniture",
+            "slug": "furniture",
+            "image": "https://i.imgur.com/Qphac99.jpeg",
+            "creationAt": "2026-01-04T17:16:38.000Z",
+            "updatedAt": "2026-01-04T17:16:38.000Z"
+          },
+          "images": [
+            "https://i.imgur.com/3oXNBst.jpeg",
+            "https://i.imgur.com/ErYYZnT.jpeg",
+            "https://i.imgur.com/boBPwYW.jpeg"
+          ],
+          "creationAt": "2026-01-04T17:16:38.000Z",
+          "updatedAt": "2026-01-04T17:16:38.000Z"
+        }
+      }
+    },
+    {
+      "id": "0625",
+      "userId": "c890",
+      "product": {
+        "id": "50",
+        "title": "Trendy Pink-Tinted Sunglasses",
+        "subtitle": "Miscellaneous",
+        "price": 38,
+        "image": "https://i.imgur.com/0qQBkxX.jpg",
+        "images": [
+          "https://i.imgur.com/0qQBkxX.jpg",
+          "https://i.imgur.com/I5g1DoE.jpg",
+          "https://i.imgur.com/myfFQBW.jpg"
+        ],
+        "description": "Step up your style game with these fashionable black-framed, pink-tinted sunglasses. Perfect for making a statement while protecting your eyes from the glare. Their bold color and contemporary design make these shades a must-have accessory for any trendsetter looking to add a pop of color to their ensemble.",
+        "raw": {
+          "id": 50,
+          "title": "Trendy Pink-Tinted Sunglasses",
+          "slug": "trendy-pink-tinted-sunglasses",
+          "price": 38,
+          "description": "Step up your style game with these fashionable black-framed, pink-tinted sunglasses. Perfect for making a statement while protecting your eyes from the glare. Their bold color and contemporary design make these shades a must-have accessory for any trendsetter looking to add a pop of color to their ensemble.",
+          "category": {
+            "id": 5,
+            "name": "Miscellaneous",
+            "slug": "miscellaneous",
+            "image": "https://i.imgur.com/BG8J0Fj.jpg",
+            "creationAt": "2026-01-04T17:16:38.000Z",
+            "updatedAt": "2026-01-04T17:16:38.000Z"
+          },
+          "images": [
+            "https://i.imgur.com/0qQBkxX.jpg",
+            "https://i.imgur.com/I5g1DoE.jpg",
+            "https://i.imgur.com/myfFQBW.jpg"
+          ],
+          "creationAt": "2026-01-04T17:16:38.000Z",
+          "updatedAt": "2026-01-04T17:16:38.000Z"
+        }
+      }
+    }
+  ],
+  "cart": [
+    {
+      "id": "7b91",
+      "userId": "c890",
+      "product": {
+        "id": "33",
+        "title": "Modern Minimalist Workstation Setup",
+        "subtitle": "Furniture",
+        "price": 49,
+        "image": "https://i.imgur.com/3oXNBst.jpeg",
+        "images": [
+          "https://i.imgur.com/3oXNBst.jpeg",
+          "https://i.imgur.com/ErYYZnT.jpeg",
+          "https://i.imgur.com/boBPwYW.jpeg"
+        ],
+        "description": "Elevate your home office with our Modern Minimalist Workstation Setup, featuring a sleek wooden desk topped with an elegant computer, stylish adjustable wooden desk lamp, and complimentary accessories for a clean, productive workspace. This setup is perfect for professionals seeking a contemporary look that combines functionality with design.",
+        "raw": {
+          "id": 33,
+          "title": "Modern Minimalist Workstation Setup",
+          "slug": "modern-minimalist-workstation-setup",
+          "price": 49,
+          "description": "Elevate your home office with our Modern Minimalist Workstation Setup, featuring a sleek wooden desk topped with an elegant computer, stylish adjustable wooden desk lamp, and complimentary accessories for a clean, productive workspace. This setup is perfect for professionals seeking a contemporary look that combines functionality with design.",
+          "category": {
+            "id": 3,
+            "name": "Furniture",
+            "slug": "furniture",
+            "image": "https://i.imgur.com/Qphac99.jpeg",
+            "creationAt": "2026-01-04T17:16:38.000Z",
+            "updatedAt": "2026-01-04T17:16:38.000Z"
+          },
+          "images": [
+            "https://i.imgur.com/3oXNBst.jpeg",
+            "https://i.imgur.com/ErYYZnT.jpeg",
+            "https://i.imgur.com/boBPwYW.jpeg"
+          ],
+          "creationAt": "2026-01-04T17:16:38.000Z",
+          "updatedAt": "2026-01-04T17:16:38.000Z"
+        }
+      },
+      "qty": 1
+    }
+  ],
+  "orders": [
+    {
+      "id": "9653",
+      "userId": "c890",
+      "createdAt": "2026-01-04T19:19:41.408Z",
+      "items": [
+        {
+          "id": "17c7",
+          "userId": "c890",
+          "product": {
+            "id": "19",
+            "title": "Opna Women's Short Sleeve Moisture",
+            "subtitle": "women's clothing",
+            "price": 7.95,
+            "image": "https://fakestoreapi.com/img/51eg55uWmdL._AC_UX679_t.png",
+            "description": "100% Polyester, Machine wash, 100% cationic polyester interlock, Machine Wash & Pre Shrunk for a Great Fit, Lightweight, roomy and highly breathable with moisture wicking fabric which helps to keep moisture away, Soft Lightweight Fabric with comfortable V-neck collar and a slimmer fit, delivers a sleek, more feminine silhouette and Added Comfort",
+            "raw": {
+              "id": 19,
+              "title": "Opna Women's Short Sleeve Moisture",
+              "price": 7.95,
+              "description": "100% Polyester, Machine wash, 100% cationic polyester interlock, Machine Wash & Pre Shrunk for a Great Fit, Lightweight, roomy and highly breathable with moisture wicking fabric which helps to keep moisture away, Soft Lightweight Fabric with comfortable V-neck collar and a slimmer fit, delivers a sleek, more feminine silhouette and Added Comfort",
+              "category": "women's clothing",
+              "image": "https://fakestoreapi.com/img/51eg55uWmdL._AC_UX679_t.png",
+              "rating": {
+                "rate": 4.5,
+                "count": 146
+              }
+            }
+          },
+          "qty": 1
+        }
+      ],
+      "total": 7.95,
+      "status": "PLACED"
+    },
+    {
+      "id": "8ba3",
+      "userId": "c890",
+      "createdAt": "2026-01-05T05:37:54.888Z",
+      "items": [
+        {
+          "id": "b6f8",
+          "userId": "c890",
+          "product": {
+            "id": "1",
+            "title": "Fjallraven - Foldsack No. 1 Backpack, Fits 15 Laptops",
+            "subtitle": "men's clothing",
+            "price": 109.95,
+            "image": "https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_t.png",
+            "description": "Your perfect pack for everyday use and walks in the forest. Stash your laptop (up to 15 inches) in the padded sleeve, your everyday",
+            "raw": {
+              "id": 1,
+              "title": "Fjallraven - Foldsack No. 1 Backpack, Fits 15 Laptops",
+              "price": 109.95,
+              "description": "Your perfect pack for everyday use and walks in the forest. Stash your laptop (up to 15 inches) in the padded sleeve, your everyday",
+              "category": "men's clothing",
+              "image": "https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_t.png",
+              "rating": {
+                "rate": 3.9,
+                "count": 120
+              }
+            }
+          },
+          "qty": 1
+        }
+      ],
+      "total": 109.95,
+      "status": "PLACED"
+    }
+  ],
+  "customProducts": [
+    {
+      "id": "8329",
+      "productId": "c_1767552333713",
+      "title": "hello",
+      "price": 500,
+      "description": "sadfgafgfd",
+      "category": "custom",
+      "image": "file:///storage/emulated/0/Android/data/com.universalshop/files/Pictures/4ce94062-56cf-4a5d-8343-25c17c7e9642.jpg",
+      "rating": {
+        "rate": 0,
+        "count": 0
+      }
+    },
+    {
+      "id": "fec6",
+      "productId": "c_1767552393186",
+      "title": "ghj",
+      "price": 0,
+      "description": "",
+      "category": "custom",
+      "image": "",
+      "rating": {
+        "rate": 0,
+        "count": 0
+      }
+    }
+  ]
+}
